@@ -2,9 +2,9 @@
   "MissWhenceSale": {
     "enabled": true,
     "collectionHandle": "sale-items",
-    "discountPercent": 50,
+    "discountPercent": 40,
     "showCardBadge": false,
-    "badgeText": "-50%"
+    "badgeText": "-40%"
   },
   "HorizonLayout": [
     {
